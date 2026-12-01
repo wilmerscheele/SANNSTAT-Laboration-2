@@ -1,62 +1,62 @@
-Studiepopulationen är alla förstföderskor (994 st), boende i Malmö, som besökte
-någonav fyra mödravårdscentraler (täcker ca 90%) under tiden september 1991
+Studiepopulationen ?r alla f?rstf?derskor (994 st), boende i Malm?, som bes?kte
+n?gonav fyra m?drav?rdscentraler (t?cker ca 90%) under tiden september 1991
 till september 1992. 872 personer valde att delta. Missfall (17 st) och
-tvillingfödslar (12 st) ströks. Kvar blev 747 personer som besvarade en enkät
-på MVC och en på BB efter förlossningen.
+tvillingf?dslar (12 st) str?ks. Kvar blev 747 personer som besvarade en enk?t
+p? MVC och en p? BB efter f?rlossningen.
 
-Man är intresserad av hur psykosocial stress påverkar risken för att föda ett
-för litet (undernärt) barn.
+Man ?r intresserad av hur psykosocial stress p?verkar risken f?r att f?da ett
+f?r litet (undern?rt) barn.
 
-"För litet" (SGA = small for gestational age) ligger mer än 2
-standardavvikelser under medelvikten för födelseveckan, olika för pojkar och
-flickor. Man kan tyvärr inte skilja på barn som är små pga. undernäring och
-sådana som "skall" vara små, därför behöver man korrigera för moderns längd:
-små mödrar borde få små barn.
+"F?r litet" (SGA = small for gestational age) ligger mer ?n 2
+standardavvikelser under medelvikten f?r f?delseveckan, olika f?r pojkar och
+flickor. Man kan tyv?rr inte skilja p? barn som ?r sm? pga. undern?ring och
+s?dana som "skall" vara sm?, d?rf?r beh?ver man korrigera f?r moderns l?ngd:
+sm? m?drar borde f? sm? barn.
 
-Psykosocial stress kan definieras som brist på instrumentellt stöd ("har du
-någon du kan få hjälp av med praktiska saker?"), emotionellt stöd ("har du
-någon du kan prata med"), social förankring ("har du bra kontakt med släkten?")
-och/eller socialt deltagande ("hur ofta går du på bio?").
+Psykosocial stress kan definieras som brist p? instrumentellt st?d ("har du
+n?gon du kan f? hj?lp av med praktiska saker?"), emotionellt st?d ("har du
+n?gon du kan prata med"), social f?rankring ("har du bra kontakt med sl?kten?")
+och/eller socialt deltagande ("hur ofta g?r du p? bio?").
 
-Man vet också att rökning ökar risken och eventuellt också moderns ålder
-(större risk i den högsta åldersgruppen). Dessutom kan man kanske ta hänsyn
-till födelseland, låg utbildning, alkoholkonsumtion, motionsvanor (tränar man
-mycket tar man all näring själv), om man inte sammanbor med barnets far och om
-barnet är oplanerat.
+Man vet ocks? att r?kning ?kar risken och eventuellt ocks? moderns ?lder
+(st?rre risk i den h?gsta ?ldersgruppen). Dessutom kan man kanske ta h?nsyn
+till f?delseland, l?g utbildning, alkoholkonsumtion, motionsvanor (tr?nar man
+mycket tar man all n?ring sj?lv), om man inte sammanbor med barnets far och om
+barnet ?r oplanerat.
 
-Man kan också behöva BMI = (vikt i kg)/(längd i m)^2 som mått på om moderns är
-välnärd (längd och vikt korrelerar för mycket för att tas med samtidigt).
+Man kan ocks? beh?va BMI = (vikt i kg)/(l?ngd i m)^2 som m?tt p? om moderns ?r
+v?ln?rd (l?ngd och vikt korrelerar f?r mycket f?r att tas med samtidigt).
 
-Filen birth.dat är en ascii-fil som innehåller 26 variabler, 747 individer. En
-punkt betyder saknat värde.
+Filen birth.dat ?r en ascii-fil som inneh?ller 26 variabler, 747 individer. En
+punkt betyder saknat v?rde.
 
 Variabler:
  1. graviditetsdag
- 2. kön                         1=pojke,        2=flicka
+ 2. k?n                         1=pojke,        2=flicka
  3. barnets vikt i gram
- 4. moderns ålder i år
+ 4. moderns ?lder i ?r
  5. SGA                         0=normalviktig, 1=underviktig
  6. kompikationer               0=inga,         1=komplikationer
- 7. moderns födelseland         0=sverige,      1=utomlands
-   (utomlands = man själv och båda föräldrarna födda utomlands)
- 8. åldersgrupp                 1=15-24 år, 2=25-29 år, 3=30-44 år
- 9. instrumentellt stöd         0=ja,           1=nej (brist)
-10. emotionellt stöd            0=ja,           1=nej (brist)
-11. social förankring           0=ja,           1=nej (brist)
+ 7. moderns f?delseland         0=sverige,      1=utomlands
+   (utomlands = man sj?lv och b?da f?r?ldrarna f?dda utomlands)
+ 8. ?ldersgrupp                 1=15-24 ?r, 2=25-29 ?r, 3=30-44 ?r
+ 9. instrumentellt st?d         0=ja,           1=nej (brist)
+10. emotionellt st?d            0=ja,           1=nej (brist)
+11. social f?rankring           0=ja,           1=nej (brist)
 12. socialt deltagande          0=ja,           1=nej (brist)
-13. barnets längd i cm
-14. barnets huvudomfång i cm
+13. barnets l?ngd i cm
+14. barnets huvudomf?ng i cm
 15. moderns vikt i kg
-16. moderns längd i cm
-17. utbildning                  1=>12 år, 2=10-12 år, 3=<9år
+16. moderns l?ngd i cm
+17. utbildning                  1=>12 ?r, 2=10-12 ?r, 3=<9?r
 18. sambo med fadern            1=ja,           2=nej
 19. planerat barn               1=ja,           2=nej
-20. rökvanor                    1=icke-rökare, 2=slutat, 3=röker
-21. passiv rökning              0=nej,          1=ja
+20. r?kvanor                    1=icke-r?kare, 2=slutat, 3=r?ker
+21. passiv r?kning              0=nej,          1=ja
 22. kort moder                  0=normal,       1=kort
-23. lätt moder                  0=normal,       1=lätt
-24. rökexponering               1=ingen rök, 2=passiv rök, 3=egen rök
-25. motion                      1=låg-medel,    3=hög
+23. l?tt moder                  0=normal,       1=l?tt
+24. r?kexponering               1=ingen r?k, 2=passiv r?k, 3=egen r?k
+25. motion                      1=l?g-medel,    3=h?g
 26. alkohol                     0=absolutist, 1=slutat pga. gravid, 2=dricker
 
-Datamaterialet kommer ifrån Anna Lindgren, anna@maths.lth.se.
+Datamaterialet kommer ifr?n Anna Lindgren, anna@maths.lth.se.
