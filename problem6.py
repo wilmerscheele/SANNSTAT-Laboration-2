@@ -25,10 +25,10 @@ alpha = 0.05
 n_x = len(x)
 n_y = len(y)
 
-s_x = np.std(x, ddof=1)
-s_y = np.std(y, ddof=1)
+s_x = np.std(x, ddof=1) # Stickprovsstandardavvikelse för icke-rökare
+s_y = np.std(y, ddof=1) # Stickprovsstandardavvikelse för rökare
 
-dof = n_x + n_y - 2
+dof = n_x + n_y - 2  # Frihetsgrader för t-fördelningen
 
 s = np.sqrt(((n_x - 1) * s_x**2 + (n_y - 1) * s_y**2) / dof)  # Antar att variansen är lika för rökare och icke-rökare
 

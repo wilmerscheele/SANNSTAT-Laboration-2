@@ -14,7 +14,9 @@ smokers = (birth[:, 19] == 3)
 x = birth[non_smokers, 2]
 y = birth[smokers, 2]
 
-print(np.sum(birth[:, 19] == 3))
+print(np.shape(x))
+
+# print(np.sum(birth[:, 19] == 3))
 
 # Skapa en stor figur.
 plt.figure(figsize=(8, 8))
