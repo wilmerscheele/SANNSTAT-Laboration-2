@@ -18,7 +18,6 @@ delta = np.mean(x) - np.mean(y)
 
 # Vi vill hitta konfidensintervallet för skillnaden i medelvärden. 
 # x och y approximativt normalfördelade och oberoende.
-# Vi kan använda t-fördelningen för att beräkna konfidensintervallet.
 
 alpha = 0.05
 
@@ -28,7 +27,7 @@ n_y = len(y)
 s_x = np.std(x, ddof=1) # Stickprovsstandardavvikelse för icke-rökare
 s_y = np.std(y, ddof=1) # Stickprovsstandardavvikelse för rökare
 
-lambda_alpha_2 = stats.norm.ppf(1-alpha/2)
+lambda_alpha_2 = stats.norm.ppf(1-alpha/2)  # .norm ty skillnad mellan t och norm är liten när x och y är approximativt normalfördelade och n_x och n_y är stora.
 
 lower_bound = delta - lambda_alpha_2 * np.sqrt(s_x**2/n_x + s_y**2/n_y)
 
