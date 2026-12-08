@@ -39,7 +39,6 @@ log_y = beta_hat[0] + beta_hat[1] * 2025
 y_2025 = np.exp(log_y)
 print(f"Skattning för y när x=2025: {y_2025:.3e}")
 
-"""
+
 p_value = stats.jarque_bera(res).pvalue  
 print(f"p-värde: {p_value:.4e}")
-"""

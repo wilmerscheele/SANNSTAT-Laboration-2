@@ -28,15 +28,11 @@ n_y = len(y)
 s_x = np.std(x, ddof=1) # Stickprovsstandardavvikelse för icke-rökare
 s_y = np.std(y, ddof=1) # Stickprovsstandardavvikelse för rökare
 
-dof = n_x + n_y - 2  # Frihetsgrader för t-fördelningen
+lambda_alpha_2 = stats.norm.ppf(1-alpha/2)
 
-s = np.sqrt(((n_x - 1) * s_x**2 + (n_y - 1) * s_y**2) / dof)  # Antar att variansen är lika för rökare och icke-rökare
+lower_bound = delta - lambda_alpha_2 * np.sqrt(s_x**2/n_x + s_y**2/n_y)
 
-t_alpha_2 = stats.t.ppf(1-alpha/2, dof)
-
-lower_bound = delta - t_alpha_2 * s * np.sqrt(1/n_x + 1/n_y)
-
-upper_bound = delta + t_alpha_2 * s * np.sqrt(1/n_x + 1/n_y)
+upper_bound = delta + lambda_alpha_2 * np.sqrt(s_x**2/n_x + s_y**2/n_y)
 
 print(f"Skillnaden i medelvärden är: {delta:.3f}")
 print(f"Konfidensintervallet för skillnaden i medelvärden är: [{lower_bound:.3f}, {upper_bound:.3f}]")
